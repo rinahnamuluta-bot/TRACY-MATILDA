@@ -1,0 +1,234 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <name="viewport" content="width=device-width,initial -scale=1"/>
+  <title>ECY FASHIONS — Modern Sustainable Fashion</title>
+  <name="description" content="ECY FASHIONS — curated contemporary and sustainable fashion. Shop collections, view lookbooks, and contact us." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#889096;--card:#1ca4d2;--muted:#94a3b8;--accent:#ff6b6b;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;smooth-font-synthesis:antialiased;background:linear-gradient(180deg,#071428 0%, #0f1724 100%);color:#e6eef6}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1150px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#f9a8d4);display:flex;align-items:center;justify-content:center;font-weight:800;color:#081126}
+    .brand h1{margin:0;font-size:20px}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{font-weight:600;color:var(--muted)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-top:20px}
+    .hero-card{background:var(--glass);padding:30px;border-radius:16px;backdrop-filter: blur(6px);box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    .hero h2{margin:0 0 12px;font-size:32px}
+    .hero p{color:var(--muted);line-height:1.5}
+    .cta{display:inline-block;margin-top:18px;background:linear-gradient(90deg,var(--accent),#f59e0b);padding:12px 18px;border-radius:10px;color:#081126;font-weight:700}
+
+    /* Cards */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:14px;border-radius:12px}
+    .card img{width:100%;height:220px;object-fit:cover;border-radius:8px}
+    .card h3{margin:10px 0 6px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    <p> <img src="images 3.jpeg">gallery
+    /* Footer */
+    footer{margin-top:28px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+    .social a{margin-right:12px;color:var(--muted);font-weight:600}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      nav{display:none}
+    }
+    @media (max-width:480px){
+      .gallery img{height:120px}
+      .hero h2{font-size:24px}
+    }
+
+    /* small utilities */
+    .tag{display:inline-block;padding:6px 10px;background:rgba(255,255,255,0.02);border-radius:999px;font-weight:700;color:var(--muted);font-size:13px}
+    .price{font-weight:800}
+    .pill{display:inline-block;padding:6px 10px;background:#071834;border-radius:999px}
+    .nav-toggle{display:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">EC</div>
+        <div>
+          <h1>ECY FASHIONS</h1>
+          <div class="muted">Modern • Ethical • Curated</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#collections">Collections</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <span class="tag">New Arrivals • 2025</span>
+        <h2>Contemporary styles, responsibly made</h2>
+        <p>ECY FASHIONS blends modern silhouettes with timeless craft. We prioritize sustainable materials, fair factories, and designs that last beyond seasons.</p>
+        <a class="cta" href="#collections">Shop the Collection</a>
+
+        <div class="grid" style="margin-top:20px">
+          <div class="card">
+            <img src="images.jpeg" alt="Minimal Dress">
+            <h3>Minimal Silk Dress</h3>
+            <div class="muted">Signature silhouette — lightweight silk blend</div>
+            <div style="margin-top:8px"><span class="price">ugshs 50k</span></div>
+          </div>
+
+          <div class="card">
+            <img src="images (2).jpeg" alt="Tailored Coat">
+            <h3>Tailored Wool Coat</h3>
+            <div class="muted">Warm, structured, sustainably sourced wool</div>
+            <div style="margin-top:8px"><span class="price">ugshs40k</span></div>
+          </div>
+
+          <div class="card">
+            <img src="images (5).jpeg" alt="Casual Knit">
+            <h3>Organic Cotton Knit</h3>
+            <div class="muted">Soft handfeel — everyday essential</div>
+            <div style="margin-top:8px"><span class="price">ugshs500k</span></div>
+          </div>
+        </div>
+      </div>
+
+      <aside style="padding:0 6px">
+        <div style="background:linear-gradient(180deg,#082033,#0b1f2e);padding:18px;border-radius:12px;">
+          <h3 style="margin:0 0 8px">ECY Lookbook</h3>
+          <p class="muted" style="margin:0 0 12px">A selection of editorial shots and street-style edits for the season.</p>
+          <div class="gallery">
+            <img src="images (6).jpeg" alt="Look 1">
+            <img src="images.jpeg" alt="Look 2">
+            <img src="images (3).jpeg" alt="Look 3">
+          </div>
+          <a class="cta" href="#lookbook" style="display:inline-block;margin-top:12px">View Full Lookbook</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="collections" style="margin-top:30px">
+      <h2 style="margin-bottom:6px">Collections</h2>
+      <p class="muted">Explore our curated collections — each one carefully designed and ethically produced.</p>
+
+      <div class="grid" style="margin-top:14px">
+        <div class="card">
+          <img src="IMG_4920.PNG" alt="Essentials">
+          <h3>Essentials</h3>
+          <div class="muted">Timeless pieces for everyday wear.</div>
+        </div>
+
+        <div class="card">
+          <img src="IMG_4924.PNG" alt="Sustainable">
+          <h3>Sustainable Series</h3>
+          <div class="muted">Organic fibers, low-impact dyes, transparent sourcing.</div>
+        </div>
+
+        <div class="card">
+          <img src="IMG_4923.PNG" alt="Limited Editions">
+          <h3>Limited Editions</h3>
+          <div class="muted">Small-batch runs and artist collaborations.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lookbook" style="margin-top:28px">
+      <h2>Lookbook</h2>
+      <p class="muted">Editorial & street-style photos. Wear the season.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+        <img src="IMG_4922.PNG" alt="look" style="width:320px;height:420px;object-fit:cover;border-radius:12px">
+        <div style="flex:1;min-width:260px;background:var(--glass);padding:18px;border-radius:12px">
+          <h3>Editorial: Urban Minimalism</h3>
+          <p class="muted">Clean lines and muted palettes — our styling direction for the season focuses on durability and ease.</p>
+          <ul class="muted">
+            <li>Neutral colorways</li>
+            <li>Layering with light outerwear</li>
+            <li>Accessories with purpose</li>
+          </ul>
+          <a class="pill" href="#collections" stsle="margin-top:12px;display:inline-block">Shop Editor's Picks</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <h2>About ECY FASHIONS</h2>
+      <p class="muted">Founded to create garments that respect people and the planet. ECY FASHIONS is a small collective of designers, patternmakers, and artisans collaborating with certified suppliers.</p>
+      <div style="display:flex;gap:18px;margin-top:12px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px;background:linear-gradient(180deg,#051428,#081a2b);padding:16px;border-radius:10px">
+          <h4 style="margin:0 0 8px">Sustainability</h4>
+          <p class="muted">We use organic and recycled fibers, low-water dyeing techniques, and pack shipments with recycled materials.</p>
+        </div>
+        <div style="flex:1;min-width:260px;background:linear-gradient(180deg,#051428,#081a2b);padding:16px;border-radius:10px">
+          <h4 style="margin:0 0 8px">Craft</h4>
+          <p class="muted">Our partners are small factories and certified ateliers who pay living wages and maintain safe working conditions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Contact & Store</h2>
+      <p class="muted">Have a question, wholesale inquiry, or press request? Reach out — we aim to reply within 48 hours.</p>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px">
+        <form style="flex:1;min-width:300px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:16px;border-radius:10px" onsubmit="event.preventDefault();showToast();">
+          <label class="muted">Your name</label><br>
+          <input type="text" id="name" placeholder="Jane Doe" style="width:100%;padding:10px;margin-top:6px;border-radius:8px;border:0;background:#071428;color:#e6eef6">
+          <label class="muted" style="margin-top:8px;display:block">Email</label>
+          <input type="email" id="email" placeholder="jane@domain.com" style="width:100%;padding:10px;margin-top:6px;border-radius:8px;border:0;background:#071428;color:#e6eef6">
+          <label class="muted" style="margin-top:8px;display:block">Message</label>
+          <textarea id="msg" rows="5" placeholder="Tell us about your inquiry..." style="width:100%;padding:10px;margin-top:6px;border-radius:8px;border:0;background:#071428;color:#e6eef6"></textarea>
+          <button class="cta" style="margin-top:10px">Send Message</button>
+        </form>
+
+        <div style="width:320px;min-width:260px;background:linear-gradient(180deg,#021223,#041424);padding:16px;border-radius:10px">
+          <h4 style="margin:0 0 8px">Store</h4>
+          <p class="muted" style="margin:0 0 8px">ECY FASHIONS — Sample Studio<br>123 Fashion Ave (Sample Address)<br>Open by appointment</p>
+          <h4 style="margin-top:12px">Wholesale</h4>
+          <p class="muted">Email: wholesale@ecyfashions.example</p>
+          <div style="margin-top:12px" class="social">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Tiktok</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>ECY FASHIONS</strong>
+        <div class="muted">© ECY FASHIONS 2025</div>
+      </div>
+      <div class="muted">Designed by NAMUGANGA TRACY MATILDA A0787 • Built for longevity</div>
+    </footer>
+  </div>
+
+  <script>
+    function showToast(){
+      const name = document.getElementById('name').value || 'Friend';
+      alert('Thanks, ' + name + '! Your message has been recorded (demo).');
+      document.getElementById('name').value='';
+      document.getElementById('email').value='';
+      document.getElementById('msg').value='';
+    }
+  </script>
+</body>
+</html>
+
